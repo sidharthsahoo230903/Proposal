@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Great+Vibes&display=swap');
+
+body {
+    margin: 0;
+    height: 100vh;
+    background: radial-gradient(circle at top, #2b0033, #000);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    color: white;
+    font-family: 'Dancing Script', cursive;
+}
+
+.scene { text-align: center; }
+.hidden { display: none; }
+
+/* 💌 Envelope */
+.envelope {
+    position: relative;
+    font-size: 90px;
+    cursor: pointer;
+    display: inline-block;
+    animation: envelopePulse 2s infinite ease-in-out;
+}
+.envelope:hover { transform: scale(1.15); }
+
+.envelope::after {
+    content: "❤️";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 28px;
+    pointer-events: none;
+    animation: heartPulse 1.5s infinite ease-in-out;
+}
+
+@keyframes envelopePulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.08); }
+    100% { transform: scale(1); }
+}
+
+@keyframes heartPulse {
+    0% { transform: translate(-50%, -50%) scale(1); }
+    50% { transform: translate(-50%, -50%) scale(1.25); }
+    100% { transform: translate(-50%, -50%) scale(1); }
+}
+
+/* 📄 Letter */
+.letter {
+    width: 420px;
+    padding: 50px;
+    border-radius: 10px;
+    background: repeating-linear-gradient(white, white 28px, #cce7ff 29px);
+    box-shadow: 0 0 30px purple;
+    border-left: 6px solid red;
+    cursor: pointer;
+}
+
+.letter h1 {
+    color: darkred;
+    font-family: 'Great Vibes', cursive;
+    font-size: 40px;
+}
+
+.hint {
+    font-size: 16px;
+    color: gray;
+    margin-top: 10px;
+}
+
+/* 🎁 Proposal Box */
+.box {
+    width: 180px;
+    height: 120px;
+    background: linear-gradient(145deg, #8b0000, #4b0000);
+    margin: auto;
+    border-radius: 10px;
+    position: relative;
+    cursor: pointer;
+    border: 3px solid gold;
+    box-shadow: 0 0 20px gold, 0 10px 25px rgba(0,0,0,0.8);
+}
+
+.lid {
+    width: 180px;
+    height: 40px;
+    background: linear-gradient(145deg, purple, #5a005a);
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-radius: 10px 10px 0 0;
+    transform-origin: top;
+    transition: transform 0.8s ease;
+    border-bottom: 3px solid gold;
+}
+
+.ring {
+    font-size: 45px;
+    position: absolute;
+    top: 45px;
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 0;
+    transition: opacity 1s;
+}
+
+.open .lid { transform: rotateX(130deg); }
+.open .ring { opacity: 1; }
+
+.question {
+    margin-top: 60px;
+    font-size: 28px;
+    display: none;
+    font-family: 'Great Vibes', cursive;
+}
+
+.buttons, .success { display: none; }
+
+button {
+    padding: 12px 25px;
+    margin: 10px;
+    border-radius: 30px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    font-family: 'Dancing Script', cursive;
+    font-size: 18px;
+}
+
+#yesBtn { background: gold; color: black; }
+#noBtn { background: black; color: red; position: absolute; }
+
+.success {
+    font-size: 32px;
+    margin-top: 25px;
+    color: yellow;
+    text-shadow: 0 0 10px gold;
+    font-family: 'Great Vibes', cursive;
+}

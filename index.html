@@ -1,0 +1,56 @@
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Proposal</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 💌 Envelope Scene -->
+<div class="scene" id="envelopeScene">
+    <div class="envelope" id="envelope">✉️</div>
+</div>
+
+<!-- 📄 Letter Scene -->
+<div class="scene hidden" id="letterScene">
+    <div class="letter" id="letter">
+        <h1>I have a proposal to make</h1>
+        <div class="hint">(Tap the letter)</div>
+    </div>
+</div>
+
+<!-- 🎁 Proposal Scene -->
+<div class="scene hidden" id="proposalScene">
+
+    <div class="box" id="box">
+        <div class="lid"></div>
+        <div class="ring">💍</div>
+    </div>
+
+    <div class="question" id="question">
+        Will you be my fashion model forever?
+    </div>
+
+    <div class="buttons" id="buttons">
+        <button id="yesBtn">YES</button>
+        <button id="noBtn">NO</button>
+    </div>
+
+    <div class="success" id="success">
+        Yayyyyy ❤️ Best decision ever!
+    </div>
+
+</div>
+
+<!-- 🔊 SOUND EFFECTS -->
+<audio id="paperSound" src="PAPER.mp3"></audio>
+<audio id="appearSound" src="APPEAR.mp3"></audio>
+<audio id="boxSound" src="BOX.mp3"></audio>
+<audio id="yesSound" src="YES.mp3"></audio>
+<audio id="noSound" src="NO.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
